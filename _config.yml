@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+title: "Competitive Intel to Conversion Site — Claude Code skill"
+description: "A Claude Code skill for competitive research, ai agent workflows, llm automation, buyer pain mining, and conversion-focused website strategy."
+plugins:
+  - jekyll-seo-tag
